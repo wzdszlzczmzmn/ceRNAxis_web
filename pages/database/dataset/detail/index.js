@@ -44,7 +44,7 @@ const DatasetDetailPage = ({}) => {
     return (
         <>
             <Head>
-                <title>{dataset} | ceRNAxisDB</title>
+                <title>{dataset} | ceRNAtax</title>
                 <meta
                     name="description"
                     content={`Details of dataset ${dataset}`}

@@ -50,11 +50,11 @@ const LogoSection = () => (
                 ceRNA
             </Box>
             <Box component="span" sx={{ color: ACCENT_CORAL, fontWeight: "bold" }}>
-                xis
+                tax
             </Box>
-            <Box component="span" sx={{ color: PRIMARY_BLUE, fontWeight: "bold" }}>
-                DB
-            </Box>
+            {/*<Box component="span" sx={{ color: PRIMARY_BLUE, fontWeight: "bold" }}>*/}
+            {/*    DB*/}
+            {/*</Box>*/}
         </Stack>
     </Box>
 )

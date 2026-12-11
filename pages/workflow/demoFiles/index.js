@@ -52,7 +52,7 @@ const DemoFiles = () => {
     return (
         <>
             <Head>
-                <title>Demo Files | ceRNAxisDB</title>
+                <title>Demo Files | ceRNAtax</title>
             </Head>
 
             <Stack spacing={4} sx={{ marginTop: "24px" }}>

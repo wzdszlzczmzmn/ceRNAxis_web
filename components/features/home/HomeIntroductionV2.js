@@ -80,9 +80,8 @@ const HomeIntroduction = ({}) => (
                             color: ACCENT_CORAL,
                         }}
                     >
-                        xis
+                        tax
                     </Box>
-                    DB
                 </Box>
 
                 <Stack
@@ -116,11 +115,11 @@ const HomeIntroduction = ({}) => (
                             lineHeight: 1.65,
                         }}
                     >
-                        ceRNAxisDB is a next-generation cancer ceRNA resource that integrates pan-cancer bulk RNA data,
+                        ceRNAtax is a next-generation cancer ceRNA resource that integrates pan-cancer bulk RNA data,
                         single-cell transcriptomics, and spatial transcriptomics to identify clinically stratified ceRNA
                         axes across human cancers. Built from curated bulk cohorts including TCGA, TARGET, GEO, and
                         other public cancer datasets, single-cell data from TISCH2, and spatial transcriptomic resources
-                        from 10x Genomics and scTML, ceRNAxisDB provides cohort-specific axes spanning cancer
+                        from 10x Genomics and scTML, ceRNAtax provides cohort-specific axes spanning cancer
                         types and cohorts, derived from bulk samples, single cells, and spatial spots.
                         Each axis is linked to layered translational annotations for survival, tumour microenvironment,
                         immune-checkpoint blockade, pathway activity, reproducibility, perturbation response, drug

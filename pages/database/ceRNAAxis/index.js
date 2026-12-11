@@ -6,7 +6,7 @@ const DatabasePage = ({}) => {
     return (
         <>
             <Head>
-                <title>Databases | ceRNAxisDB</title>
+                <title>Databases | ceRNAtax</title>
                 <meta name="description" content="ceRNAxis Database Table"/>
             </Head>
             <Stack spacing={4} sx={{ marginTop: '24px' }}>

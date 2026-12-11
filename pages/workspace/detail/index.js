@@ -81,7 +81,7 @@ const TaskDetail = () => {
     return (
         <>
             <Head>
-                <title>Workflow Result | ceRNAxisDB</title>
+                <title>Workflow Result | ceRNAtax</title>
             </Head>
 
             {DetailComponent ? (

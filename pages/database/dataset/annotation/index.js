@@ -167,7 +167,7 @@ const DatasetAnnotationPage = () => {
         <>
             <Head>
                 <title>
-                    {dataset} Annotations | ceRNAxisDB
+                    {dataset} Annotations | ceRNAtax
                 </title>
 
                 <meta

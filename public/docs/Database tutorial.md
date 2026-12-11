@@ -2,7 +2,7 @@
 
 ## Database Overview
 
-The ceRNAxisDB Database provides two major data resources: RNA expression databases and a ceRNA axis interaction network database\.
+The ceRNAtax Database provides two major data resources: RNA expression databases and a ceRNA axis interaction network database\.
 
 The RNA expression databases are organized by RNA biotype and include four sub\-databases:
 

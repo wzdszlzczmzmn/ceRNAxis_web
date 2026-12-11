@@ -15,7 +15,7 @@ const timelineItems = [
                 </Title>
 
                 <Box>
-                    Added the <strong>ceRNAxisDB Workflow System</strong> for user-driven ceRNA axis analysis.
+                    Added the <strong>ceRNAtax Workflow System</strong> for user-driven ceRNA axis analysis.
                     The workflow system provides three complementary analysis modes, covering custom RNA list
                     querying, cohort-based differential expression analysis, and TCGA reference-integrated analysis.
 
@@ -54,7 +54,7 @@ const timelineItems = [
                 </Title>
 
                 <Box>
-                    Completed the <strong>ceRNAxisDB Database System</strong>, including RNA expression databases
+                    Completed the <strong>ceRNAtax Database System</strong>, including RNA expression databases
                     and the ceRNA axis interaction network database. Users can browse cancer-related RNA expression
                     datasets, inspect dataset metadata, download expression files, and explore ceRNA regulatory
                     relationships.
@@ -90,7 +90,7 @@ const timelineItems = [
 const News = () => {
     return (
         <Card
-            title={<Title level={3}>ceRNAxisDB Release Notes</Title>}
+            title={<Title level={3}>ceRNAtax Release Notes</Title>}
             style={{
                 borderRadius: "8px",
                 boxShadow: "0 4px 10px rgba(0, 0, 0, 0.1)",

@@ -4,7 +4,7 @@
 
 # Workflow
 
-The **ceRNAxisDB workflow system** provides three complementary analysis modes for exploring ceRNA regulatory mechanisms across cancer datasets. These workflows range from simple ceRNA axis querying to full transcriptome-based differential expression and reference-integrated analysis.
+The **ceRNAtax workflow system** provides three complementary analysis modes for exploring ceRNA regulatory mechanisms across cancer datasets. These workflows range from simple ceRNA axis querying to full transcriptome-based differential expression and reference-integrated analysis.
 
 ## Module 1 ：ceRNA Axis Custom List Query
 
@@ -123,7 +123,7 @@ After submitting an analysis task, users can click `Workspace` on the navigation
 
 ## Output Visualization  
 
-Similar to the Annotation page in mRNA datasets, the result page for each task in **ceRNAxisDB** generates a series of interactive visualization modules based on the selected workflow. These visual outputs dynamically reflect the ceRNA analysis results derived from the uploaded RNA lists or reference-based computations.
+Similar to the Annotation page in mRNA datasets, the result page for each task in **ceRNAtax** generates a series of interactive visualization modules based on the selected workflow. These visual outputs dynamically reflect the ceRNA analysis results derived from the uploaded RNA lists or reference-based computations.
 
 The visualization components include the **ceRNA interaction network**, which displays regulatory relationships among miRNAs, mRNAs, lncRNAs, and circRNAs, as well as immune-related annotations such as immune-associated nodes and edges. Users can interactively search RNAs, adjust network views, and explore regulatory connectivity patterns.
 
